@@ -26,7 +26,7 @@ authority. The agent gets the same brief and the same assessment a human sees, m
 the plot, and is never told which warnings were real.
 
 ```bash
-git clone https://github.com/ponzgpt/brink && cd brink
+git clone https://github.com/javierponz/brink && cd brink
 npm install && npm run build:node
 ```
 
